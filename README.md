@@ -22,6 +22,7 @@ A classifier trained on photos should also recognise the same objects in paintin
 |---|---|
 | `Milestone_1/` | Milestone 1 - Reproduce: PACS data (source, exploration, train/val/test splits) and the DomainBed ERM ResNet-50 baseline |
 | `Milestone_2/` | Milestone 2 - Improve: DINOv2 and CLIP backbones, adapted with linear probe, LoRA and full fine-tuning |
+| `Milestone_3/` | Milestone 3 - Contribute: fine-tuning against zero-shot CLIP, weight averaging (WiSE-FT), few images per class, reliability of the confidence scores |
 
 Each folder has its own README with the details, the instructions to run the code and the results. The notebooks are saved with their outputs. Everything runs on Google Colab.
 
@@ -40,6 +41,10 @@ We replaced the ResNet-50 with DINOv2 and CLIP and compared three ways of adapti
 | CLIP ViT-B/16 | 96.7 | 97.1 | 95.4 |
 
 CLIP zero-shot, without any training, reaches 97.2. What we changed and why, how we tested it, the full results table and the discussion are in the README of `Milestone_2/`.
+
+## Milestone 3 - Contribute
+
+Full fine-tuning of CLIP ViT-B/16 is below CLIP zero-shot on the held-out domain. Over 5 seeds it loses 1.2 points (p = 0.0005), mostly on sketch. WiSE-FT, the weight average of the zero-shot and the fine-tuned model, fixes it: with α = 0.5 it reaches 97.5 ± 0.3, above the fine-tuned model (95.9 ± 0.8) and zero-shot (97.1 ± 0.1). The same holds with only 1, 4 or 16 images per class. All models are over-confident on sketch. We also tried six further ideas and report all of them; the one that worked is a larger CLIP, ViT-L/14 + WiSE-FT, with 98.6 ± 0.2 (3 seeds). Details in the README of `Milestone_3/`.
 
 ## Related materials
 
