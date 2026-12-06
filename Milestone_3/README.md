@@ -176,7 +176,7 @@ How we avoided fooling ourselves. Every idea was compared with the E21 model on 
 |---|---|---|---|
 | 1 | ResNet-50, ERM | 84.9 | 78.3 |
 | 2 | CLIP ViT-B/16 + LoRA (one seed) | 97.1 | 92.4 |
-| 2 | CLIP ViT-B/16 zero-shot (no training) | 97.2 | 90.8 |
+| 2 | CLIP ViT-B/16 zero-shot (no training) | 97.2 | 91.0 |
 | 3 | CLIP ViT-B/16, WiSE-FT 0.5 (5 seeds), main result | 97.5 ± 0.3 | 92.2 ± 0.8 |
 | 3 | CLIP ViT-L/14, WiSE-FT 0.5 (3 seeds), best model | 98.6 ± 0.2 | 95.3 ± 0.6 |
 

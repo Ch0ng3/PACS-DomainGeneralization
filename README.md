@@ -55,3 +55,9 @@ Full fine-tuning of CLIP ViT-B/16 is below CLIP zero-shot on the held-out domain
 - Paper, PACS: https://arxiv.org/abs/1710.03077
 - Paper, DINOv2: https://arxiv.org/abs/2304.07193
 - Paper, CLIP: https://arxiv.org/abs/2103.00020
+- Paper, LoRA: https://arxiv.org/abs/2106.09685
+- Paper, WiSE-FT (robust fine-tuning of zero-shot models): https://arxiv.org/abs/2109.01903
+- Paper, FLYP (fine-tune like you pretrain): https://arxiv.org/abs/2212.00638
+- Paper, SWA (stochastic weight averaging): https://arxiv.org/abs/1803.05407
+- Paper, SWAD (domain generalization by seeking flat minima): https://arxiv.org/abs/2102.08604
+- Paper, Deep CORAL: https://arxiv.org/abs/1607.01719
