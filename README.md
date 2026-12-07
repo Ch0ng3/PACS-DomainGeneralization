@@ -26,6 +26,13 @@ A classifier trained on photos should also recognise the same objects in paintin
 
 Each folder has its own README with the details, the instructions to run the code and the results. The notebooks are saved with their outputs. Everything runs on Google Colab.
 
+## Requirements and data
+
+- Google Colab with a GPU. Milestone 2 ran on an A100, Milestone 3 on an A100 or an L4 (the time per run of each notebook is in the README of `Milestone_3/`). CLIP ViT-L/14 needs at least an L4. The data preparation notebook of Milestone 1 needs only a CPU.
+- Colab's pre-installed PyTorch and torchvision. Each notebook installs what is missing in its first cells: `wilds`, `gdown` and `datasets` for Milestone 1, `open_clip_torch`, `wilds` and `datasets` for Milestones 2 and 3. DomainBed is cloned from https://github.com/facebookresearch/DomainBed and patched by the notebooks.
+- Data: the notebooks download PACS themselves from Hugging Face (`flwrlabs/pacs`, 9991 images) into `/content/data/PACS`, in DomainBed's folder layout. Nothing has to be downloaded by hand. The details and the train/val/test splits are in `Milestone_1/`.
+- Google Drive: Milestones 2 and 3 save the result of every run to Drive as soon as it finishes, so a session that stops can be resumed.
+
 ## Milestone 1 - Reproduce
 
 ERM with an ImageNet ResNet-50 (resnet50_augmix off), model chosen on the training-domain validation set: 84.9% average accuracy on the held-out domain, against 85.5% in the DomainBed paper. Details in the README of `Milestone_1/`.
