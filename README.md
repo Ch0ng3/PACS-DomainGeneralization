@@ -1,6 +1,6 @@
 # Which pretraining generalises? Vision backbones under domain shift
 
-Deep Learning, Project 5 (DomainBed on PACS).
+Deep Learning, Project 4 (DomainBed on PACS).
 
 ## Team
 
